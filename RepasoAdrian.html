@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plan de práctica de Matemáticas - Adrián 2.º ESO</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #5b6472;
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --accent: #dbeafe;
+      --border: #e5e7eb;
+      --success: #16a34a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2563eb, #38bdf8);
+      color: white;
+      padding: 48px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+    }
+
+    header p {
+      max-width: 760px;
+      margin: 16px auto 0;
+      font-size: 1.1rem;
+    }
+
+    main {
+      width: min(1100px, 92%);
+      margin: 32px auto 56px;
+    }
+
+    .intro {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 28px;
+      box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+    }
+
+    .intro h2 {
+      margin-top: 0;
+      color: var(--primary-dark);
+    }
+
+    .tips {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .tip {
+      background: var(--accent);
+      border-radius: 14px;
+      padding: 14px;
+      font-weight: 600;
+    }
+
+    section {
+      margin-top: 36px;
+    }
+
+    section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 16px;
+      border-left: 6px solid var(--primary);
+      padding-left: 12px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      color: var(--primary-dark);
+      font-size: 1.25rem;
+    }
+
+    .card p {
+      margin: 8px 0;
+    }
+
+    .label {
+      display: inline-block;
+      margin-top: 10px;
+      margin-bottom: 4px;
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 11px 16px;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      border-radius: 999px;
+      font-weight: 700;
+      text-align: center;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .button:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    .playlist {
+      border-top: 5px solid #ef4444;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 20px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .small-note {
+      margin-top: 20px;
+      padding: 14px;
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      border-radius: 14px;
+      color: #7c2d12;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Matemáticas 2.º ESO</h1>
+    <p>Zona de práctica para Adrián: recursos, fichas y vídeos para repasar paso a paso los contenidos principales del curso.</p>
+  </header>
+
+  <main>
+    <div class="intro">
+      <h2>Cómo trabajar esta página</h2>
+      <p>
+        La idea es avanzar poco a poco. Primero se puede ver un vídeo corto o consultar una explicación,
+        después realizar algunos ejercicios y, por último, corregir los errores con calma.
+      </p>
+
+      <div class="tips">
+        <div class="tip">1. Elige un tema concreto.</div>
+        <div class="tip">2. Mira una explicación si lo necesitas.</div>
+        <div class="tip">3. Practica con ejercicios.</div>
+        <div class="tip">4. Revisa los fallos y repite.</div>
+      </div>
+
+      <div class="small-note">
+        Consejo: es mejor practicar 20 o 30 minutos con concentración que intentar hacerlo todo de golpe.
+      </div>
+    </div>
+
+    <section>
+      <h2>Materiales y fichas</h2>
+
+      <div class="grid">
+        <article class="card">
+          <div>
+            <h3>Material de Matemáticas 2.º ESO – IES Eduardo Janeiro</h3>
+            <p>
+              Página con fichas de trabajo, refuerzo y ampliación de Matemáticas de 2.º ESO.
+              Incluye actividades de divisibilidad, números enteros, fracciones, proporcionalidad,
+              porcentajes, álgebra, ecuaciones, funciones, estadística, geometría y volúmenes.
+            </p>
+            <span class="label">Uso recomendado</span>
+            <p>
+              Ideal para repasar por unidades y practicar con fichas similares a las trabajadas en clase.
+            </p>
+          </div>
+          <a class="button" href="https://ieseduardojaneiro.org/matematicas-2o-eso/" target="_blank" rel="noopener noreferrer">
+            Abrir recurso
+          </a>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Cuadernillo de verano de Matemáticas 2.º ESO</h3>
+            <p>
+              Cuadernillo completo de recuperación y repaso de Matemáticas de 2.º ESO.
+              Incluye ejercicios de divisibilidad, números enteros, fracciones, proporcionalidad,
+              porcentajes, álgebra, ecuaciones, sistemas de ecuaciones y geometría.
+            </p>
+            <span class="label">Uso recomendado</span>
+            <p>
+              Muy útil para practicar poco a poco durante varios días, especialmente si necesita reforzar
+              operaciones básicas y contenidos esenciales del curso.
+            </p>
+          </div>
+          <a class="button" href="https://www.iescampodecalatrava.es/images/stories/file/MATES_PENDIENTES/VERANO/2eso.pdf" target="_blank" rel="noopener noreferrer">
+            Abrir cuadernillo
+          </a>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Recursos de Matemáticas 2.º ESO – EducaMadrid</h3>
+            <p>
+              Página con recursos de Matemáticas de 2.º ESO organizados para repasar y practicar
+              distintos contenidos del curso. Puede servir como apoyo para reforzar teoría,
+              ejercicios y actividades complementarias.
+            </p>
+            <span class="label">Uso recomendado</span>
+            <p>
+              Recurso de apoyo para repasar temas concretos cuando necesite practicar más o consultar
+              materiales adicionales.
+            </p>
+          </div>
+          <a class="button" href="https://www.educa2.madrid.org/web/dpto_matematicas1/recursos-2-eso" target="_blank" rel="noopener noreferrer">
+            Abrir recurso
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Vídeos explicativos</h2>
+
+      <div class="grid">
+        <article class="card playlist">
+          <div>
+            <h3>Vídeos de Matemáticas 2.º ESO</h3>
+            <p>
+              Lista de vídeos de Matemáticas de 2.º ESO con explicaciones breves, teoría básica
+              y ejercicios resueltos. Los vídeos están pensados para repasar los contenidos principales
+              del curso de forma clara y rápida.
+            </p>
+            <span class="label">Uso recomendado</span>
+            <p>
+              Ideal para ver una explicación antes de hacer ejercicios o para repasar un tema que no haya
+              quedado claro en clase.
+            </p>
+          </div>
+          <a class="button" href="https://youtube.com/playlist?list=PL16zm8z0lIv0zBs8vFAD5jYTEIx4610A4&si=rII2cCHzHEy8ZZ9b" target="_blank" rel="noopener noreferrer">
+            Ver playlist
+          </a>
+        </article>
+
+        <article class="card playlist">
+          <div>
+            <h3>MATEMÁTICAS 2.º ESO</h3>
+            <p>
+              Playlist de vídeos para repasar Matemáticas de 2.º ESO. Incluye contenidos como números
+              naturales, números enteros, simplificación de signos y otros temas básicos del curso.
+            </p>
+            <span class="label">Uso recomendado</span>
+            <p>
+              Adecuada para reforzar explicaciones paso a paso, especialmente en temas de cálculo
+              y operaciones básicas.
+            </p>
+          </div>
+          <a class="button" href="https://youtube.com/playlist?list=PLdoueooXOHM8sNuGhL7qeIOMCfG4EXCfQ&si=vDTQw2k6i00f42mr" target="_blank" rel="noopener noreferrer">
+            Ver playlist
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Página de práctica creada para Adrián · Matemáticas 2.º ESO
+  </footer>
+</body>
+</html>
